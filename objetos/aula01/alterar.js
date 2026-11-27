@@ -1,6 +1,6 @@
 const pessoa = {
-    nome: "Xaxá",
-    profissao: "Professor",
+    nome: "vitoria",
+    profissao: "estudante",
 };
 
 console.log(pessoa.nome);

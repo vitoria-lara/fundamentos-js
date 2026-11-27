@@ -1,7 +1,7 @@
 const cliente = {
-    nome: "Xaxá",
-    idade: 44,
-    email: "xaxa@firma.com",
+    nome: "vitoria",
+    idade: 16,
+    email: "vitoria@firma.com",
     telefone: ["4255555444", "42999885544"],
     saldo: 200,
     efetuaPagamento: function (valor){
